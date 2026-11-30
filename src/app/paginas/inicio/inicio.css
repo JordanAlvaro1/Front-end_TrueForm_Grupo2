@@ -379,3 +379,56 @@
   .team-grid { grid-template-columns: 1fr 1fr; }
   .hero h1 { font-size: 2rem; }
 }
+
+/* VIDEOS DE PRESENTACIÓN */
+
+.videos-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.video-card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+}
+
+.video-card:hover {
+  transform: translateY(-5px);
+}
+
+.video-card h3 {
+  color: #142638;
+  font-size: 20px;
+  margin-bottom: 18px;
+}
+
+.video-card iframe {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  min-height: 200px;
+  border: none;
+  border-radius: 12px;
+}
+
+.video-card p {
+  font-size: 14px;
+  color: #64748b;
+  margin-top: 15px;
+  line-height: 1.6;
+}
+
+/* RESPONSIVE PARA CELULARES */
+
+@media (max-width: 768px) {
+  .videos-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
